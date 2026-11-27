@@ -5,9 +5,7 @@ Software Laboratory antillia.com<br><br>
 This is the first experiment of Image Segmentation for <b>Pneumonia-CT </b>
  based on
 our <a href="https://github.com/sarah-antillia/TensorFlow-FlexUNet-Image-Segmentation-Model">TensorFlowFlexUNet Model</a>
- (<b>TensorFlow Flexible UNet Image Segmentation Model for Multiclass</b>) and a 512x512-pixel PNG
- ImageMask dataset  
-<br><br>
+ (<b>TensorFlow Flexible UNet Image Segmentation Model for Multiclass</b>) and a 512x512-pixel PNG 
 <a href="https://drive.google.com/file/d/1enDzJcJu0sYZbCAULOCg8pBsgLuN033q/view?usp=sharing">
 <b>Pneumonia-CT-ImageMask-Dataset.zip
 </b>
